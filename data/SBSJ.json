@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T21:46:55.471525+00:00",
-  "data_referencia": "2026-11-30",
+  "updated_at": "2026-12-03T10:48:53.700642+00:00",
+  "data_referencia": "2026-12-03",
   "airport_icao": "SBSJ",
   "airport_name": "SBSJ",
   "airport_info": {
@@ -11,5 +11,28 @@
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
   "arrivals": [],
-  "departures": []
+  "departures": [
+    {
+      "callsign": "TAM9552",
+      "numero_voo": "9552",
+      "airline_icao": "TAM",
+      "airline": "LATAM",
+      "equipamento_icao": "E295",
+      "equipamento": "Embraer E195-E2",
+      "assentos": "0",
+      "etapa": "1",
+      "tipo_operacao": "Internacional",
+      "tipo_servico": "SOBREVOOS OU TRASLADOS OPERACIONAIS INTERNACIONAL",
+      "origem_icao": "SBSJ",
+      "destino_icao": "SGAS",
+      "partida_iso": "2026-12-03T19:00:00-03:00",
+      "chegada_iso": "2026-12-03T21:15:00-03:00",
+      "partida_brt": "19:00",
+      "chegada_brt": "21:15",
+      "status": "programado",
+      "fonte": "SIROS/ANAC",
+      "rota": "SGAS",
+      "rota_nome": "SGAS"
+    }
+  ]
 }
